@@ -1,0 +1,49 @@
+1*
+   
+request input from user
+     
+if positive number store the value
+      
+repeat process if integer is even 
+
+if integer is 0 STOP
+
+output the largest integer
+
+2*
+
+request user to input name
+
+store name value in first_name
+
+print "Hello, World" if first_name output
+
+3*
+
+random numbers 
+
+add all numbers and then divide to get their value
+
+4*
+
+request users to add grocery items
+
+sort items in from A to Z
+
+take items off list when user buys them
+
+print grocery items that are left to buy
+
+5*
+
+store even number value to X
+
+store odd number value to Y
+
+add both values
+
+divide both values
+
+multiply both values
+
+print the end value
